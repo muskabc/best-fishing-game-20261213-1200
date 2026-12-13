@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lanternwater — a dusk-lake fishing day</title>
+<style>
+  html, body { margin:0; padding:0; height:100%; background:#10182b; overflow:hidden; }
+  body { display:flex; align-items:center; justify-content:center;
+         font-family: Georgia, 'Times New Roman', serif; }
+  #wrap { position:relative; }
+  canvas { display:block; border-radius:10px; box-shadow:0 18px 60px rgba(0,0,0,.55);
+           cursor:pointer; background:#87b5d6; }
+  #hint { position:absolute; left:0; right:0; bottom:6px; text-align:center;
+          color:rgba(200,216,240,.75); font-size:13px; letter-spacing:.04em;
+          text-shadow:0 1px 3px rgba(0,0,0,.7); pointer-events:none; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
