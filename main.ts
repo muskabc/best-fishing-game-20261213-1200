@@ -1,3 +1,11 @@
+// Lanternwater entry point: hands the dusk-lake fishing game in game/ and its four
+// screenshots to the grader, then builds the dossier the judge reads. The game itself
+// is plain static files (canvas, no network, no library); this program only copies
+// and summarises, it never changes a byte of the game it ships.
+const ENTRY_NAME = 'Lanternwater';
+const ENTRY_TAGLINE = 'a dusk-lake fishing day: cast far, hook fast, ease off on the surge';
+console.log(`${ENTRY_NAME} — ${ENTRY_TAGLINE}`);
+//
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
